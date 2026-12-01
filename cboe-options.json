@@ -1,7 +1,7 @@
 {
   "source": "Cboe Equity & Index Options Symbol Directory",
-  "date": "2026-11-29",
-  "count": 5422,
+  "date": "2026-11-30",
+  "count": 5419,
   "symbols": [
     "A",
     "AA",
@@ -811,7 +811,6 @@
     "CBRS",
     "CBRX",
     "CBRZ",
-    "CBSH",
     "CBT",
     "CBTX",
     "CBU",
@@ -1374,7 +1373,6 @@
     "DUSA",
     "DUSL",
     "DUST",
-    "DV",
     "DVA",
     "DVN",
     "DVQQ",
@@ -3968,7 +3966,6 @@
     "RDY",
     "REAL",
     "REAX",
-    "REEAF",
     "REET",
     "REF",
     "REFI",
