@@ -1,7 +1,7 @@
 {
   "source": "Cboe Equity & Index Options Symbol Directory",
-  "date": "2026-12-18",
-  "count": 5380,
+  "date": "2026-12-19",
+  "count": 5381,
   "symbols": [
     "A",
     "AA",
@@ -2862,6 +2862,7 @@
     "LIT",
     "LITE",
     "LITS",
+    "LITX",
     "LITZ",
     "LIVN",
     "LKFN",
