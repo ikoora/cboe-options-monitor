@@ -1,7 +1,7 @@
 {
   "source": "Cboe Equity & Index Options Symbol Directory",
-  "date": "2026-12-20",
-  "count": 5381,
+  "date": "2026-12-21",
+  "count": 5379,
   "symbols": [
     "A",
     "AA",
@@ -583,7 +583,6 @@
     "BILS",
     "BIO",
     "BIOA",
-    "BIOX",
     "BIP",
     "BIRK",
     "BIS",
@@ -3298,7 +3297,6 @@
     "NHC",
     "NHI",
     "NHP",
-    "NHTC",
     "NI",
     "NIC",
     "NICE",
