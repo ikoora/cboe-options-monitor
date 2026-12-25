@@ -1,7 +1,7 @@
 {
   "source": "Cboe Equity & Index Options Symbol Directory",
-  "date": "2026-12-23",
-  "count": 5386,
+  "date": "2026-12-24",
+  "count": 5385,
   "symbols": [
     "A",
     "AA",
@@ -1225,7 +1225,6 @@
     "DE",
     "DEA",
     "DECK",
-    "DEEP",
     "DEFT",
     "DEI",
     "DELL",
