@@ -1,7 +1,7 @@
 {
   "source": "Cboe Equity & Index Options Symbol Directory",
-  "date": "2026-12-24",
-  "count": 5385,
+  "date": "2026-12-25",
+  "count": 5383,
   "symbols": [
     "A",
     "AA",
@@ -4640,7 +4640,6 @@
     "TEN",
     "TENB",
     "TENX",
-    "TEO",
     "TER",
     "TERG",
     "TETH",
@@ -5104,7 +5103,6 @@
     "VTEI",
     "VTES",
     "VTEX",
-    "VTGN",
     "VTI",
     "VTIP",
     "VTOL",
