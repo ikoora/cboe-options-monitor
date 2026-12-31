@@ -1,7 +1,7 @@
 {
   "source": "Cboe Equity & Index Options Symbol Directory",
-  "date": "2026-12-29",
-  "count": 5384,
+  "date": "2026-12-30",
+  "count": 5383,
   "symbols": [
     "A",
     "AA",
@@ -3030,7 +3030,6 @@
     "MELI",
     "MEME",
     "MEOH",
-    "MERCQ",
     "MESO",
     "MET",
     "META",
