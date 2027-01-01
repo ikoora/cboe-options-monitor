@@ -1,7 +1,7 @@
 {
   "source": "Cboe Equity & Index Options Symbol Directory",
-  "date": "2026-12-30",
-  "count": 5383,
+  "date": "2026-12-31",
+  "count": 5381,
   "symbols": [
     "A",
     "AA",
@@ -2138,7 +2138,6 @@
     "HELP",
     "HELX",
     "HERO",
-    "HESM",
     "HEWJ",
     "HEZU",
     "HFFG",
@@ -4609,7 +4608,6 @@
     "TBIT",
     "TBLA",
     "TBT",
-    "TCBK",
     "TCMD",
     "TCOM",
     "TCPC",
